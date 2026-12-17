@@ -59,7 +59,7 @@ export const journey: JourneyStep[] = [
     number: "08",
     when: "Oct 2026",
     title: "Biosynex, AI Engineer",
-    text: "AI Engineer (part-time), remote, for a Euronext-listed rapid diagnostics company. Building a RAG-based copilot over regulatory and quality documentation to speed up compliance and document search; deploying AI agents and automation pipelines (tender responses, reporting, recurring tasks) and leading AI adoption through training on LLMs, agentic workflows and automation.",
+    text: "AI Engineer (part-time), remote, for a Euronext-listed rapid diagnostics company. Context engineering for the Claude Enterprise rollout, piloted with one executive: a Markdown context base of their projects, contacts and open work, wired to email and files through MCP, so any agent resumes a task without being re-briefed. Also designing the shared knowledge layer behind it: a permission-aware RAG over regulatory and quality documents on SharePoint (hybrid search, Entra ID access control), exposed to the same agents via MCP.",
     now: true,
   },
 ];
