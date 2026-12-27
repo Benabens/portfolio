@@ -59,7 +59,7 @@ export const journey: JourneyStep[] = [
     number: "08",
     when: "Oct 2026",
     title: "Biosynex, AI Engineer",
-    text: "AI Engineer (part-time), remote, for a Euronext-listed rapid diagnostics company. Context engineering for the Claude Enterprise rollout, piloted with one executive: a Markdown context base of their projects, contacts and open work, wired to email and files through MCP, so any agent resumes a task without being re-briefed. Also designing the shared knowledge layer behind it: a permission-aware RAG over regulatory and quality documents on SharePoint (hybrid search, Entra ID access control), exposed to the same agents via MCP.",
+    text: "AI Engineer (part-time), remote, for a Euronext-listed rapid diagnostics company. Built a multi-agent harness: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees, reviews each pull request and sends failures back, with work routed across models by difficulty. Shared agent memory (context engineering): a Markdown knowledge base every agent reads first and updates after, so any agent can resume any task. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).",
     now: true,
   },
 ];

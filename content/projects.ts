@@ -27,9 +27,9 @@ export const caseStudies: CaseStudy[] = [
     id: "rechor",
     number: "01",
     title: "ReCHor",
-    stack: "Java 22 · JavaFX 21 · EPFL CS-108, in a pair",
+    stack: "Java 22 · JavaFX 21 · C++20 · EPFL CS-108",
     summary:
-      "A desktop journey planner for the Swiss public-transport network. It finds every Pareto-optimal journey between two Swiss stops (Connection Scan Algorithm) over real CFF timetables (~258\u00a0MB), trading arrival time against changes, by scanning the day's connections once in reverse chronological order over memory-mapped, bit-packed timetable storage that is never deserialised. JavaFX UI with accent-insensitive autocomplete, journey details, iCalendar and GeoJSON export, the search kept off the UI thread; 44 classes, ~3,600 lines of tests, 160 JUnit tests.",
+      "Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. A C++ rewrite of the core search replaces the walk over each Pareto front with cumulative label vectors: about 4x faster on a single thread, with results identical to the Java engine on 110 test destinations. JavaFX UI with accent-insensitive autocomplete, iCalendar and GeoJSON export; 160 JUnit tests.",
     metric: {
       value: "2.75 M",
       count: { target: 2.75, suffix: " M", decimals: 2 },
@@ -69,9 +69,9 @@ export const caseStudies: CaseStudy[] = [
     id: "kairo",
     number: "02",
     title: "Kairo",
-    stack: "Next.js · TypeScript · Python · PostgreSQL (Supabase, row-level security) · GitHub Actions · Railway · Vercel",
+    stack: "Python · TypeScript · Next.js · MCP · LLM APIs · PostgreSQL (Supabase) · Stripe · GitHub Actions · Railway · Vercel",
     summary:
-      "An internship search and application platform, live with public users since October 2026. A scheduled Python pipeline on Railway pulls openings from employers' public job feeds and ATS APIs, deduplicates them, then an LLM worker scores each one against every user's profile. Multi-tenant Postgres isolated by row-level security; an application copilot drafts each form answer with its source and flags uncertain ones for the user to check before submitting; 160+ tests, CI. The referral finder turns freeform notes into structured contacts with LLM extraction, then links every opening to the user's direct and indirect connections at that company, so no warm intro is missed.",
+      "An AI job-search platform. Live subscription product since Oct 2026. An MCP server (60+ tools) lets users run their job search directly from Claude or ChatGPT; its eval suite (tool choice, writes, refusals, prompt injection) exposed failures whose fixes took task success from 63% to 100% on 41 requests. A Python pipeline collects and deduplicates openings from job boards and career pages, and LLM workers score them against each user's profile through a PostgreSQL job queue with atomic claims, crash recovery, schema-checked outputs and spend caps.",
     metric: {
       value: "0–100",
       count: { target: 100, prefix: "0–" },
@@ -117,15 +117,6 @@ export const caseStudies: CaseStudy[] = [
       {
         kind: "image",
         figure: "6",
-        src: "/work/kairo/copilot.webp",
-        width: 2000,
-        height: 1250,
-        alt: "Kairo application section, for a made-up applicant: two fields left for the user, a start date and a certification box to tick themselves; the other answers drafted, one marked pre-filled from your local profile, an availability answer marked To check and a motivation answer marked Draft to review.",
-        caption: "The application copilot: each answer drafted with its source, the uncertain ones flagged, and what only the user can fill left to them. Nothing is sent by the app.",
-      },
-      {
-        kind: "image",
-        figure: "7",
         wide: true,
         src: "/work/kairo/network.webp",
         width: 2000,
@@ -142,13 +133,13 @@ export const caseStudies: CaseStudy[] = [
     id: "cortex",
     number: "03",
     title: "Cortex",
-    stack: "Next.js · TypeScript · PostgreSQL · Drizzle · LaTeX · Railway",
+    stack: "TypeScript · Next.js · MCP · LLM APIs · PostgreSQL · Stripe · Docker · LaTeX · GitHub Actions · Railway",
     summary:
-      "An exam-preparation platform. It learns each course's exam format from past papers, weights every topic by how heavily it was examined, schedules spaced revision on weak points, and generates faithful practice exams via a multi-pass LLM pipeline; I used it to prepare my own exams in 3 EPFL courses. Per-user Postgres schemas and cost caps; open to sign-ups since October 2026.",
+      "An AI exam-preparation platform, live subscription product since October 2026. Learns each course's exam format from past papers and generates practice exams in it; long jobs resume after a crash. An eval bench (fixed cases, blind LLM judge, regression gate in CI) compares models and prompts on quality, cost and run time. Paid generations are safe under concurrency (8 simultaneous requests, one job, one charge). The remote MCP server (OAuth 2.1) is in the official MCP registry, so students can practise from Claude or ChatGPT.",
     metric: {
       value: "330+",
       count: { target: 330, suffix: "+" },
-      caption: "tests. Answers accepted only if verified by sandboxed code execution or symbolic checks.",
+      caption: "tests in the public repository.",
     },
     tags: ["exam preparation", "live", "open source"],
     links: [
@@ -159,7 +150,7 @@ export const caseStudies: CaseStudy[] = [
       {
         // Landing captured headless at 1440×900 @2x from cortexexam.com (22 November 2026).
         kind: "image",
-        figure: "8",
+        figure: "7",
         wide: true,
         src: "/work/cortex/landing.webp",
         width: 2000,
@@ -172,7 +163,7 @@ export const caseStudies: CaseStudy[] = [
         // on its development data for CS-233 Introduction to Machine Learning: captured
         // headless at 1440×900 @2x on 22 November 2026. The app is in French.
         kind: "image",
-        figure: "9",
+        figure: "8",
         wide: true,
         src: "/work/cortex/home.webp",
         width: 2000,
@@ -182,16 +173,16 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         kind: "image",
-        figure: "10",
+        figure: "9",
         src: "/work/cortex/exams.webp",
         width: 2000,
         height: 1250,
         alt: "Cortex, Exams page: the exam composer with 16 multiple-choice and 3 open questions, the format detected from the real final, 180 minutes and 116 points, and two ready mock exams marked 16 multiple-choice questions verified.",
-        caption: "The exam composer: the real final's format, detected from past papers, becomes the default, and each ready exam says how many of its answers were verified.",
+        caption: "The exam composer: the real final's format, detected from past papers, becomes the default, and each ready exam is one click away.",
       },
       {
         kind: "image",
-        figure: "11",
+        figure: "10",
         src: "/work/cortex/revision.webp",
         width: 2000,
         height: 1250,
@@ -211,7 +202,7 @@ export const caseStudies: CaseStudy[] = [
     id: "addiction",
     number: "04",
     title: "Gaming Addiction Prediction",
-    stack: "Python · NumPy, no ML libraries · EPFL CS-233, team of 3",
+    stack: "Python · NumPy, no ML libraries · EPFL CS-233",
     summary:
       "Predicted gaming-addiction level (3 classes) and score (0–10) from gaming and mental-health data with KNN, logistic/linear regression, K-Means and an MLP with hand-written backpropagation, every gradient checked against finite differences; two written reports. The point is what accuracy hides: the first MLP scored 85% while never once predicting the rare class, 3% of the data. Inverse-frequency weighted cross-entropy lifted rarest-class recall from 0 to 0.69 and macro-F1 from 0.55 to 0.76 (test set), for 0.75 points of accuracy.",
     metric: {
@@ -226,7 +217,7 @@ export const caseStudies: CaseStudy[] = [
       {
         // Counts read off Figure 2 (a) and (b) of reports/milestone2_report.pdf.
         kind: "matrix",
-        figure: "12",
+        figure: "11",
         classes: ["Low", "Medium", "High"],
         panels: [
           { title: "Before: sigmoid + MSE", rows: [[266, 14, 0], [32, 75, 0], [0, 13, 0]] },
@@ -247,7 +238,7 @@ export const caseStudies: CaseStudy[] = [
     id: "icoop",
     number: "05",
     title: "ICoop",
-    stack: "Java · PlayEngine (course engine) · EPFL CS-107, in a pair",
+    stack: "Java · PlayEngine (course engine) · EPFL CS-107",
     summary:
       "A two-player cooperative 2D game on the course's engine: a fire-and-water co-op game with a boss fight, in the spirit of Fireboy and Watergirl. Each player passes what the other cannot; every interaction between players, projectiles, enemies and elemental walls goes through double dispatch (visitor pattern), and each cell decides what can walk or fly over it. Four areas, keys, orbs, bombs, a chest added beyond the brief, and a final boss with ranged attacks and a conditional weak spot. ~3,700 lines.",
     metric: {
@@ -262,7 +253,7 @@ export const caseStudies: CaseStudy[] = [
         // Frames rendered off screen from the repo: the engine drawn into a BufferedImage
         // at 2×, the players walked by a scripted keyboard.
         kind: "image",
-        figure: "13",
+        figure: "12",
         src: "/work/icoop/spawn.webp",
         width: 1920,
         height: 1080,
@@ -271,7 +262,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         kind: "image",
-        figure: "14",
+        figure: "13",
         src: "/work/icoop/orbway.webp",
         width: 1920,
         height: 1080,
@@ -280,7 +271,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         kind: "image",
-        figure: "15",
+        figure: "14",
         src: "/work/icoop/maze.webp",
         width: 1920,
         height: 1080,
