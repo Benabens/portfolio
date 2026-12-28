@@ -62,4 +62,11 @@ export const journey: JourneyStep[] = [
     text: "AI Engineer (part-time), remote, for a Euronext-listed rapid diagnostics company. Built a multi-agent harness: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees, reviews each pull request and sends failures back, with work routed across models by difficulty. A shared memory for the agents (context engineering): a knowledge base each one reads first and updates after, so any agent can resume any task. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).",
     now: true,
   },
+  {
+    number: "09",
+    when: "Dec 2026",
+    title: "Digital Epidemiology Lab, Undergraduate AI Researcher",
+    text: "EPFL, Prof. Marcel Salathé's lab. Research on Transformer models that predict a person's blood-glucose curve for the two hours after a meal, from glucose-sensor and meal data of 1,000+ participants. First step: a benchmark on people the models have never seen, to measure how well they work for a new user.",
+    now: true,
+  },
 ];

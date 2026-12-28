@@ -135,7 +135,7 @@ export const caseStudies: CaseStudy[] = [
     title: "Cortex",
     stack: "TypeScript · Next.js · MCP · LLM APIs · PostgreSQL · Stripe · Docker · LaTeX · GitHub Actions · Railway",
     summary:
-      "An AI exam-preparation platform, live subscription product since October 2026. Learns each course's exam format from past papers and generates practice exams in it; long jobs resume after a crash. An eval bench (fixed cases, blind LLM judge, regression gate in CI) compares models and prompts on quality, cost and run time. Paid generations are safe under concurrency (8 simultaneous requests, one job, one charge). Its MCP server (OAuth 2.1) is published in the official Claude and ChatGPT directories and in the MCP registry.",
+      "An AI exam-preparation platform, live subscription product since October 2026. Learns each course's exam format from past papers and generates practice exams in it; long jobs resume after a crash. An eval bench (fixed cases, blind LLM judge, regression gate in CI) compares models and prompts on quality, cost and run time. If a user sends the same request several times at once, only one exam is generated and billed. Its MCP server, with secure sign-in (OAuth), is published in the official Claude and ChatGPT directories and in the MCP registry.",
     metric: {
       value: "330+",
       count: { target: 330, suffix: "+" },
