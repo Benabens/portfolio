@@ -27,6 +27,6 @@ export const profile = {
     { label: "Expected graduation", value: "Jan 2028" },
     { label: "Now", value: "AI Engineer (part-time) at Biosynex · Teaching Assistant at EPFL" },
     { label: "Looking for", value: "Software engineering or applied ML, Summer 2027" },
-    { label: "Languages", value: "French (native), English (fluent), Hebrew (basic), Spanish (basic)" },
+    { label: "Languages", value: "French (native), English (fluent), Spanish (basic)" },
   ] satisfies Fact[],
 };

@@ -325,8 +325,8 @@ export const sideProjects: SideProject[] = [
     title: "VeriReason",
     description: "A PyTorch Transformer from first principles",
     context: "in progress",
-    href: "https://github.com/Benabens/verireason",
-    external: true,
+    href: "#more",
+    external: false,
     peek: {
       big: "In progress",
       text: "task generation, tokenizer, batched pipeline and embeddings written; attention, training loop and verifier-driven RL still to come. No number until it trains.",
