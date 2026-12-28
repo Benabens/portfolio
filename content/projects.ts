@@ -29,7 +29,7 @@ export const caseStudies: CaseStudy[] = [
     title: "ReCHor",
     stack: "Java 22 · JavaFX 21 · C++20 · EPFL CS-108",
     summary:
-      "Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. A C++ rewrite of the core search replaces the walk over each Pareto front with cumulative label vectors: about 4x faster on a single thread, with results identical to the Java engine on 110 test destinations. JavaFX UI with accent-insensitive autocomplete, iCalendar and GeoJSON export; 160 JUnit tests.",
+      "Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. The core search is rewritten in C++, about 4x faster on one thread: compact label arrays replace list scans, with the same results as the Java engine on 110 test destinations. JavaFX UI with accent-insensitive autocomplete, iCalendar and GeoJSON export; 160 JUnit tests.",
     metric: {
       value: "2.75 M",
       count: { target: 2.75, suffix: " M", decimals: 2 },
@@ -168,7 +168,7 @@ export const caseStudies: CaseStudy[] = [
         src: "/work/cortex/home.webp",
         width: 2000,
         height: 1250,
-        alt: "Cortex home, in French, for Introduction to Machine Learning: work on now, Gradient Descent & Optimization, fell once at the finals, 16% of the questions, never practised, with a Train button; then three more topics with how often each fell and their weight.",
+        alt: "Cortex home, in French, for Introduction to Machine Learning: work on now, Gradient Descent & Optimization, fell once at the finals, 16% of the questions, never practiced, with a Train button; then three more topics with how often each fell and their weight.",
         caption: "Inside the app (in French): the home screen, the topic that pays off most today, weighted by how often it fell at past finals.",
       },
       {

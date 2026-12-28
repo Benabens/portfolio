@@ -40,7 +40,7 @@ export const journey: JourneyStep[] = [
     number: "05",
     when: "Jul 2025",
     title: "Scout summer camp, co-camp director",
-    text: "Mévouillon, France. Co-directed a one-month camp for 80 children from two local groups (Nice, Strasbourg); led a team of 15 counsellors, promoted team leads and wrote the camp's full educational project. Co-managed the €80k camp budget, running the €18k food line myself (local farmers, Intermarché), and built the site at pre-camp: tents, dry toilets, wooden tables.",
+    text: "Mévouillon, France. Co-directed a one-month camp for 80 children from two local groups (Nice, Strasbourg); led a team of 15 counselors, promoted team leads and wrote the camp's full educational project. Co-managed the €80k camp budget, running the €18k food line myself (local farmers, Intermarché), and built the site at pre-camp: tents, dry toilets, wooden tables.",
   },
   {
     number: "06",
@@ -59,7 +59,7 @@ export const journey: JourneyStep[] = [
     number: "08",
     when: "Oct 2026",
     title: "Biosynex, AI Engineer",
-    text: "AI Engineer (part-time), remote, for a Euronext-listed rapid diagnostics company. Built a multi-agent harness: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees, reviews each pull request and sends failures back, with work routed across models by difficulty. Shared agent memory (context engineering): a Markdown knowledge base every agent reads first and updates after, so any agent can resume any task. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).",
+    text: "AI Engineer (part-time), remote, for a Euronext-listed rapid diagnostics company. Built a multi-agent harness: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees, reviews each pull request and sends failures back, with work routed across models by difficulty. A shared memory for the agents (context engineering): a knowledge base each one reads first and updates after, so any agent can resume any task. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).",
     now: true,
   },
 ];
