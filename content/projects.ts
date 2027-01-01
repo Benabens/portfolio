@@ -29,7 +29,7 @@ export const caseStudies: CaseStudy[] = [
     title: "ReCHor",
     stack: "Java 22 · JavaFX 21 · C++20 · EPFL CS-108",
     summary:
-      "Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. The core search is rewritten in C++, about 4x faster on one thread: compact label arrays replace list scans, with the same results as the Java engine on 110 test destinations. JavaFX UI with accent-insensitive autocomplete, iCalendar and GeoJSON export; 160 JUnit tests.",
+      "Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. The core search is rewritten in C++: about 4x faster on one thread, and 37 searches per second on 8 threads (10 on one), with the same results as the Java engine on 110 test destinations. JavaFX UI with accent-insensitive autocomplete, iCalendar and GeoJSON export; 160 JUnit tests.",
     metric: {
       value: "2.75 M",
       count: { target: 2.75, suffix: " M", decimals: 2 },
