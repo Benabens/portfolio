@@ -59,7 +59,7 @@ export const journey: JourneyStep[] = [
     number: "08",
     when: "Oct 2026",
     title: "Biosynex, AI Engineer",
-    text: "AI Engineer (part-time), remote, for a Euronext-listed rapid diagnostics company. Built a multi-agent harness: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees, reviews each pull request and sends failures back, with work routed across models by difficulty. A shared memory for the agents (context engineering): a knowledge base each one reads first and updates after, so any agent can resume any task. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).",
+    text: "AI Engineer (part-time), remote, for a Euronext-listed rapid diagnostics company. Built a multi-agent harness for long-running work: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees with their own skills and permissions, reviews each pull request and sends failures back. Built its context layer: a long-term memory each agent reads first and updates after, so any agent can resume any task. Made it run unattended: model routing by difficulty, crash recovery, retry and usage limits, and human approval for irreversible actions. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).",
     now: true,
   },
   {
